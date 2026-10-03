@@ -1,0 +1,2 @@
+We are building this system as per requirement of of Second year mobile development project at first we had no idea what to build
+but we already knew building game is one of the greatest things to do in the  realm of digital era so we are building a online multiplayer shooting game so far things are going great lets see what happens 
